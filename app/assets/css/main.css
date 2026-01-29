@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+*,
+*::before,
+*::after {
+    @apply box-border;
+}
+
+html,
+body,
+body #__nuxt,
+body #__nuxt > div {
+    @apply h-full;
+}
+
+body #__nuxt > div {
+    @apply flex flex-col bg-[#F6F6F6];
+}
